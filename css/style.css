@@ -203,11 +203,11 @@
     font-family: var(--serif);
     font-weight: 400;
     font-size: clamp(4.5rem, 12vw, 12.5rem);
-    line-height: 0.86;
+    line-height: 0.95;
     letter-spacing: -0.025em;
   }
   .hero__title em { color: var(--cobalt); }
-  .reveal-line { display: block; overflow: hidden; padding-bottom: 0.12em; margin-bottom: -0.12em; }
+  .reveal-line { display: block; overflow: hidden; padding-bottom: 0.1em; margin-bottom: -0.06em; }
   .reveal-line > span { display: block; transition: transform 1.4s var(--ease); }
   .reveal-line:nth-child(2) > span { transition-delay: 0.12s; }
   .js .reveal-line > span { transform: translateY(110%); }
