@@ -101,23 +101,21 @@ export const projects = [
   
   export const papers = [
     {
-      // TODO: paste the exact title and author list from the article
-      title: 'GenoPath: a pipeline for tumor clonal evolution analysis',
-      authors: '<strong>Tobin R.</strong>, et al.',
+      title: 'GenoPath: a pipeline to infer tumor clone composition, mutational history, and metastatic cell migration events from tumor DNA sequencing data',
+      authors: '<strong>Tobin RM</strong>, Singh S, Kumar S, Miura S',
       journal: 'Frontiers in Bioinformatics',
       year: '2025',
       doi: '10.3389/fbinf.2025.1615834',
       firstAuthor: true,
     },
-    // TODO: add your second paper
-    // {
-    //   title: '',
-    //   authors: '',
-    //   journal: '',
-    //   year: '',
-    //   doi: '',
-    //   firstAuthor: false,
-    // },
+    {
+      title: 'An evolutionary metric for estimating PhyloAges from bulk sequencing of hematopoietic stem cells reveals the tempo of blood aging in cancer and longevity',
+      authors: 'Craig JM, <strong>Tobin RM</strong>, Wolfsberger W, Oleksyk TK, Miura S, Gerhard GS, Kumar S',
+      journal: 'Journal of Molecular Evolution',
+      year: '2026',
+      doi: '10.1007/s00239-025-10296-y',
+      firstAuthor: false,
+    },
   ];
   
   export const experience = [
