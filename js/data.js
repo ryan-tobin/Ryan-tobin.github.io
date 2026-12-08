@@ -56,14 +56,17 @@ export const projects = [
     },
     {
       name: 'moadecomp',
-      kind: 'Functional Genomics · In Progress',
+      kind: 'BioML · Open Source',
       year: '2026',
-      summary: 'Causal deconvolution framework separating true on-target drug mechanisms from generic cytotoxicity and off-target stress across large-scale single-cell perturbation atlases.',
-      problem: 'Drug perturbation benchmarks and Virtual Cell models often conflate generic stress signatures with target-specific biology.',
-      build: 'Target-null cell-line auditing pipeline spanning Tahoe-100M, DepMap/PRISM, and Perturb-seq with strict anti-leakage controls.',
-      outcome: 'Active second solo research paper (repository currently private; releasing publicly with preprint).',
-      stack: ['Python', 'scRNA-seq', 'Tahoe-100M', 'DepMap', 'Modal'],
-      links: [],
+      summary: 'Target-null auditing and unsupervised orthogonal subspace deconfounding for single-cell chemical perturbation atlases (Tahoe-100M).',
+      problem: 'Layered plate/well artifacts and a shared target-independent background subspace dominate perturbation modeling (models put 78–96% of predicted energy into nuisance modes).',
+      build: 'Strict zero-leakage benchmark across Tahoe-100M, DepMap/PRISM, and Replogle K562/RPE1 CRISPRi (165 Modal H100 runs) plus label-free orthogonal subspace projection.',
+      outcome: 'Open-source MIT package with Zenodo archive; preprint forthcoming (2026).',
+      stack: ['Python', 'PyTorch', 'Tahoe-100M', 'Perturb-seq', 'Modal H100'],
+      links: [
+        { label: 'GitHub', url: 'https://github.com/ryan-tobin/moadecomp' },
+        { label: 'Zenodo', url: 'https://doi.org/10.5281/zenodo.24968999' },
+      ],
     },
   ];
   
