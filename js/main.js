@@ -62,9 +62,9 @@ function renderProjects() {
               <div><dt class="mono">Outcome</dt><dd>${p.outcome}</dd></div>
             </dl>
             <ul class="tags">${p.stack.map((t) => `<li>${t}</li>`).join('')}</ul>
-            <div class="project__links">
+            ${p.links.length ? `<div class="project__links">
               ${p.links.map((l) => `<a class="link" href="${l.url}" target="_blank" rel="noopener">${l.label} ↗</a>`).join('')}
-            </div>
+            </div>` : ''}
           </div>
         </div>
       </div>
@@ -76,11 +76,14 @@ function renderPapers() {
     <article class="paper" data-reveal>
       <div class="paper__badge mono">${p.firstAuthor ? 'First<br>Author' : 'Co-<br>Author'}</div>
       <div>
-        <p class="paper__journal mono">${p.journal} · ${p.year}</p>
+        <p class="paper__journal mono">${p.journal} · ${p.year}${p.preprint ? ' <span class="paper__tag">[Preprint]</span>' : ''}</p>
         <h3 class="paper__title">${p.title}</h3>
         <p class="paper__authors">${p.authors}</p>
       </div>
-      <a class="btn" href="https://doi.org/${p.doi}" target="_blank" rel="noopener">Read paper ↗</a>
+      <div class="paper__actions">
+        <a class="btn" href="https://doi.org/${p.doi}" target="_blank" rel="noopener">${p.preprint ? 'Read preprint' : 'Read paper'} ↗</a>
+        ${p.repo ? `<a class="btn" href="${p.repo}" target="_blank" rel="noopener">Repo ↗</a>` : ''}
+      </div>
     </article>`).join('');
 }
 

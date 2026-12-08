@@ -382,7 +382,17 @@
     color: var(--cobalt);
     text-align: center; line-height: 1.3;
   }
-  .paper__journal { color: var(--ink-3); }
+  .paper__journal { color: var(--ink-3); display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+  .paper__tag {
+    display: inline-block;
+    padding: 0.15rem 0.45rem;
+    border: 1px solid var(--cobalt);
+    border-radius: 3px;
+    color: var(--cobalt);
+    font-size: 0.72em;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
   .paper__title {
     margin: 0.4rem 0;
     font-family: var(--serif); font-weight: 400;
@@ -391,9 +401,11 @@
   }
   .paper__authors { color: var(--ink-2); }
   .paper__authors strong { color: var(--ink); font-weight: 600; }
+  .paper__actions { display: flex; flex-direction: column; gap: 0.5rem; align-items: stretch; }
+  .paper__actions .btn { text-align: center; justify-content: center; }
   @media (max-width: 860px) {
     .paper { grid-template-columns: 1fr; gap: 1.25rem; }
-    .paper .btn { justify-self: start; }
+    .paper__actions { flex-direction: row; flex-wrap: wrap; justify-self: start; }
   }
   
   /* ---------- Experience ---------- */
